@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CA3A22427E79C1FD282E89A /* OrderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38018129C0A28BAEAD96D4FA /* OrderTests.swift */; };
+		2B8DE54BB3661BA586D6354C /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0CFF82B8628E7B8852627E /* Order.swift */; };
+		3E7D5CF2509C06D9C80877D0 /* OrderListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E8F3193E18D36841891045 /* OrderListController.swift */; };
+		EE54A5E68AEA650BF3D280DC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B37AED83EE2F1C1F7A6F021 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B9F3BC0834B6B072FB979BF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C06899AD924F6F5C55497E5F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 64B21CCEE7FE2E23CCF61ABA;
+			remoteInfo = CoffeeRun;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1B37AED83EE2F1C1F7A6F021 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		38018129C0A28BAEAD96D4FA /* OrderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderTests.swift; sourceTree = "<group>"; };
+		4C0CFF82B8628E7B8852627E /* Order.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
+		9547CDC123BE309242709410 /* CoffeeRun.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CoffeeRun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5CD97F4F7AFEB3E9D7E1D8F /* CoffeeRunTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CoffeeRunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8E8F3193E18D36841891045 /* OrderListController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderListController.swift; sourceTree = "<group>"; };
+		DD5A57573FC4E8E57E66BB41 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		392A7C9BC5C260C131311B8B = {
+			isa = PBXGroup;
+			children = (
+				526DF2C05690AA03107835E0 /* App */,
+				CDF0F9B76D0C42B9769D1000 /* Tests */,
+				E26DC1B1FB4E039FC5DEF0F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		526DF2C05690AA03107835E0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1B37AED83EE2F1C1F7A6F021 /* AppDelegate.swift */,
+				DD5A57573FC4E8E57E66BB41 /* Info.plist */,
+				4C0CFF82B8628E7B8852627E /* Order.swift */,
+				D8E8F3193E18D36841891045 /* OrderListController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CDF0F9B76D0C42B9769D1000 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				38018129C0A28BAEAD96D4FA /* OrderTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E26DC1B1FB4E039FC5DEF0F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9547CDC123BE309242709410 /* CoffeeRun.app */,
+				C5CD97F4F7AFEB3E9D7E1D8F /* CoffeeRunTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		64B21CCEE7FE2E23CCF61ABA /* CoffeeRun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAA474B87299111C02C025CE /* Build configuration list for PBXNativeTarget "CoffeeRun" */;
+			buildPhases = (
+				B0C04BA618630A18C7242B4B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoffeeRun;
+			packageProductDependencies = (
+			);
+			productName = CoffeeRun;
+			productReference = 9547CDC123BE309242709410 /* CoffeeRun.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6A43FF9E8BAFE0336BBDD890 /* CoffeeRunTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37DB5193A836042CF2EA9D90 /* Build configuration list for PBXNativeTarget "CoffeeRunTests" */;
+			buildPhases = (
+				B409A2377B939CB7DD422930 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D5C4A8AFA65EF85DDDA121D0 /* PBXTargetDependency */,
+			);
+			name = CoffeeRunTests;
+			packageProductDependencies = (
+			);
+			productName = CoffeeRunTests;
+			productReference = C5CD97F4F7AFEB3E9D7E1D8F /* CoffeeRunTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C06899AD924F6F5C55497E5F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1300;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = F2C2C7385CB4403777702ABE /* Build configuration list for PBXProject "CoffeeRun" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 392A7C9BC5C260C131311B8B;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = E26DC1B1FB4E039FC5DEF0F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				64B21CCEE7FE2E23CCF61ABA /* CoffeeRun */,
+				6A43FF9E8BAFE0336BBDD890 /* CoffeeRunTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B0C04BA618630A18C7242B4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE54A5E68AEA650BF3D280DC /* AppDelegate.swift in Sources */,
+				2B8DE54BB3661BA586D6354C /* Order.swift in Sources */,
+				3E7D5CF2509C06D9C80877D0 /* OrderListController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B409A2377B939CB7DD422930 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CA3A22427E79C1FD282E89A /* OrderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D5C4A8AFA65EF85DDDA121D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 64B21CCEE7FE2E23CCF61ABA /* CoffeeRun */;
+			targetProxy = B9F3BC0834B6B072FB979BF9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1EB25C3483F6B9B998CE6125 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.CoffeeRun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		22F0E395B8AA3AF4CC7505B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.CoffeeRunTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoffeeRun.app/CoffeeRun";
+			};
+			name = Release;
+		};
+		275988618530EEB69CA97C3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		485E2004B5E26DDFA0237D22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5599AD6388CCD305118E27AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.CoffeeRun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5D890162AEB9B90B9EA293C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.CoffeeRunTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoffeeRun.app/CoffeeRun";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37DB5193A836042CF2EA9D90 /* Build configuration list for PBXNativeTarget "CoffeeRunTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D890162AEB9B90B9EA293C8 /* Debug */,
+				22F0E395B8AA3AF4CC7505B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAA474B87299111C02C025CE /* Build configuration list for PBXNativeTarget "CoffeeRun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1EB25C3483F6B9B998CE6125 /* Debug */,
+				5599AD6388CCD305118E27AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2C2C7385CB4403777702ABE /* Build configuration list for PBXProject "CoffeeRun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				485E2004B5E26DDFA0237D22 /* Debug */,
+				275988618530EEB69CA97C3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C06899AD924F6F5C55497E5F /* Project object */;
+}
