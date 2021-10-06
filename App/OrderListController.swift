@@ -7,6 +7,11 @@ final class OrderListController: UITableViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+        navigationItem.rightBarButtonItem = UIBarButtonItem(
+            barButtonSystemItem: .add,
+            target: self,
+            action: #selector(addOrder)
+        )
         title = "Coffee Run"
         navigationController?.view.tintColor = .systemBrown
         tableView.register(OrderCell.self, forCellReuseIdentifier: OrderCell.identifier)
@@ -32,6 +37,37 @@ final class OrderListController: UITableViewController {
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = tableView.dequeueReusableCell(withIdentifier: OrderCell.identifier, for: indexPath)
         (cell as? OrderCell)?.show(orders[indexPath.row])
+        cell.accessoryType = .disclosureIndicator
         return cell
+    }
+
+    override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        tableView.deselectRow(at: indexPath, animated: true)
+        showEditor(at: indexPath.row)
+    }
+
+    @objc private func addOrder() {
+        showEditor(at: nil)
+    }
+
+    private func showEditor(at row: Int?) {
+        let editor = OrderEditor()
+        editor.delegate = self
+        editor.row = row
+        editor.order = row.map { orders[$0] }
+        navigationController?.pushViewController(editor, animated: true)
+    }
+}
+
+extension OrderListController: OrderEditorDelegate {
+    func editor(_ editor: OrderEditor, didSave order: Order) {
+        if let row = editor.row {
+            guard orders.indices.contains(row) else { return }
+            orders[row] = order
+        } else {
+            orders.append(order)
+        }
+        tableView.reloadData()
+        navigationController?.popViewController(animated: true)
     }
 }
