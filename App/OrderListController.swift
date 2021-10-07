@@ -27,7 +27,10 @@ final class OrderListController: UITableViewController {
     // MARK: - Table
 
     override func tableView(_: UITableView, titleForHeaderInSection _: Int) -> String? {
-        orders.count == 1 ? "1 drink" : "\(orders.count) drinks"
+        if orders.isEmpty {
+            return "Tap + to add a drink"
+        }
+        return orders.count == 1 ? "1 drink" : "\(orders.count) drinks"
     }
 
     override func tableView(_: UITableView, numberOfRowsInSection _: Int) -> Int {
@@ -44,6 +47,16 @@ final class OrderListController: UITableViewController {
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
         showEditor(at: indexPath.row)
+    }
+
+    override func tableView(
+        _ tableView: UITableView,
+        commit editingStyle: UITableViewCell.EditingStyle,
+        forRowAt indexPath: IndexPath
+    ) {
+        guard editingStyle == .delete, orders.indices.contains(indexPath.row) else { return }
+        orders.remove(at: indexPath.row)
+        tableView.reloadSections(IndexSet(integer: 0), with: .automatic)
     }
 
     @objc private func addOrder() {
