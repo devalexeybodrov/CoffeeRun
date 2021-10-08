@@ -12,6 +12,7 @@
 		2CB67A12FFF5D74635A25900 /* OrderCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F19A558A4E6035713FACA9 /* OrderCell.swift */; };
 		3E7D5CF2509C06D9C80877D0 /* OrderListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E8F3193E18D36841891045 /* OrderListController.swift */; };
 		9E5AD2954AC20F680CE20CF1 /* OrderEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 435D24454195072F4CE4BEE7 /* OrderEditor.swift */; };
+		BD22A939E48B7DEA3AFF2C3E /* OrderListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAEF51A2F29CAB5551547F8E /* OrderListTests.swift */; };
 		EE54A5E68AEA650BF3D280DC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B37AED83EE2F1C1F7A6F021 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
@@ -33,6 +34,7 @@
 		4C0CFF82B8628E7B8852627E /* Order.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
 		9547CDC123BE309242709410 /* CoffeeRun.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CoffeeRun.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C5CD97F4F7AFEB3E9D7E1D8F /* CoffeeRunTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CoffeeRunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CAEF51A2F29CAB5551547F8E /* OrderListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderListTests.swift; sourceTree = "<group>"; };
 		D8E8F3193E18D36841891045 /* OrderListController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderListController.swift; sourceTree = "<group>"; };
 		DD5A57573FC4E8E57E66BB41 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -63,6 +65,7 @@
 		CDF0F9B76D0C42B9769D1000 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				CAEF51A2F29CAB5551547F8E /* OrderListTests.swift */,
 				38018129C0A28BAEAD96D4FA /* OrderTests.swift */,
 			);
 			path = Tests;
@@ -163,6 +166,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BD22A939E48B7DEA3AFF2C3E /* OrderListTests.swift in Sources */,
 				0CA3A22427E79C1FD282E89A /* OrderTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
